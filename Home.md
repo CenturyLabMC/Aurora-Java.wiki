@@ -2,6 +2,6 @@
 
 
 
-[Deutsche Einführung](../Introduction-DE)
+[Deutsche Einführung](https://github.com/CenturyLabMC/Aurora-Java/wiki/Introduction-DE)
 
 English introduction
