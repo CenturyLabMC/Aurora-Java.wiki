@@ -2,6 +2,22 @@
 
 Aurora kann euch sehr viel Arbeit abnehmen, wenn es darum geht, mit Datenbanken zu arbeiten.
 
+Inhaltsverzeichnis
+
+| [Zurzeit unterstützte Datenbanksysteme](https://github.com/CenturyLabMC/Aurora-Java/wiki/Database-DE#zurzeit-unterst%C3%BCtzte-datenbankensysteme) |
+| :--------------------------------------: |
+| [Beispiele (MySQL)](https://github.com/CenturyLabMC/Aurora-Java/wiki/Database-DE#beispiele-mysql) |
+| [Abfrage von Daten (ohne Bedingungen)](https://github.com/CenturyLabMC/Aurora-Java/wiki/Database-DE#abfrage-von-daten-ohne-bedingungen) |
+| [Abfrage von Daten (mit Bedingungen)](https://github.com/CenturyLabMC/Aurora-Java/wiki/Database-DE#abfrage-von-daten-mit-bedingungen) |
+| [Abfrage von Daten (mit Sortierung)](https://github.com/CenturyLabMC/Aurora-Java/wiki/Database-DE#abfrage-von-daten-mit-sortierung) |
+| [Abfrage von Daten (mit Begrenzung)](https://github.com/CenturyLabMC/Aurora-Java/wiki/Database-DE#abfrage-von-daten-mit-begrenzung) |
+| [Löschen von Bedingungen und Felder zum Sortieren](https://github.com/CenturyLabMC/Aurora-Java/wiki/Database-DE#l%C3%B6schen-von-bedingungen-und-felder-zum-sortieren) |
+| [Einfügen von Daten](https://github.com/CenturyLabMC/Aurora-Java/wiki/Database-DE#einf%C3%BCgen-von-daten) |
+| [Aktualisieren von Daten](https://github.com/CenturyLabMC/Aurora-Java/wiki/Database-DE#aktualisieren-von-daten) |
+| [Löschen von Daten](https://github.com/CenturyLabMC/Aurora-Java/wiki/Database-DE#l%C3%B6schen-von-daten) |
+| [Arbeiten mit dem ParsedResultSet](https://github.com/CenturyLabMC/Aurora-Java/wiki/Database-DE#arbeiten-mit-dem-parsedresultset) |
+| [Asynchrone Datenbankabfragen](https://github.com/CenturyLabMC/Aurora-Java/wiki/Database-DE#asynchrone-datenbankabfragen) |
+
 ## Zurzeit unterstützte Datenbankensysteme
 
 |       | Unterstützt |         Datenbank-Implementation         |         StatementBuilder-Klasse          |
