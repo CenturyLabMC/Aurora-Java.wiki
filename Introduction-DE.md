@@ -6,6 +6,6 @@ Aurora ist eine Sammlung von Klassen und nützlichen Funktionen die euch das pro
 
 Aurora bietet euch zurzeit:
 
-- Asynchrone Datenbankabfragen
+- [(A)Synchrone Datenbankabfragen](https://github.com/CenturyLabMC/Aurora-Java/wiki/Database-DE)
 - Eine unkomplizierte Logging-Klasse die ohne große Konfiguration benutzt werden kann
 - Eine Helferklasse um alle Klassen aus einem bestimmten package zu bekommen
